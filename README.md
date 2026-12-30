@@ -2,6 +2,8 @@
 
 A production-ready Mastra agent template for the [NCA Toolkit](https://github.com/stephengpope/no-code-architects-toolkit) — Stephen Pope's self-hosted media-processing API. Five domain agents (video, audio, media, image, toolkit) plus a supervisor, 15 NCA tool wrappers, an async job-polling pattern, and a full eval pipeline out of the box.
 
+**Related:** you can run this template against the upstream toolkit or against [Chowderr's fork of it](https://github.com/hamchowderr/no-code-architects-toolkit). If you'd rather have a hosted dashboard on top of the same engine than build your own agent, see [Takewon](https://takewon.com).
+
 ---
 
 ## Quickstart (5 minutes)
